@@ -1,18 +1,25 @@
-# Decision Tree Audit Contract (DTAC)
+# Decision Tree Audit Contract (DTAC) - Reference Implementation
 
-## The "Regulatory Blackbox" for AI Autonomous Agents
+## Overview
+This repository contains the official reference implementation of the **Decision Tree Audit Contract (DTAC)**, specifically the **PetGuard v4.9 Industrial Edition**.
 
-### Overview
-As global regulators (US States AGs, EU AI Act) move towards strict accountability for AI-driven physical and digital actions, the industry needs a deterministic, verifiable, and non-probabilistic audit trail. 
+## Key Features (The "Lockdown" Architecture)
+- **Sovereign Non-Repudiation**: Powered by **Ed25519** digital signatures. Evidence is signed at the node level, allowing universal verification via public keys.
+- **Physics-Level Integrity**: Implements an **Intra-lock Physical Tail Check** to prevent Split-Brain attacks and chain corruption.
+- **Atomic Persistence**: Utilizes `F_FULLFSYNC` (macOS) and `fsync` (Linux) with dual-file anchoring to survive catastrophic power loss without data drift.
+- **100% Recalculability**: Every logic constant and input parameter is snapshotted within the signed payload.
 
-DTAC is an open standard and reference architecture for:
-1. **Instruction Interception**: Preventing logic-level violations before they reach hardware (via MHS/MCP).
-2. **Decision Evidence Chains**: Mapping every AI action back to its logical prerequisite and human/digital authorization.
-3. **Deterministic Safety**: Moving beyond probabilistic guardrails to hard-coded business logic contracts.
+## Usage
+This implementation is designed to run on resource-constrained Edge devices (Raspberry Pi, etc.) while maintaining bank-grade audit logs.
 
-### Components
-- **/docs/SPECIFICATION.md**: The formal Decision Tree Runtime Contract.
-- **/reference-impl**: Sample "Audit Proxy" implementation in Python.
+### Installation
+```bash
+export PETGUARD_SIGNING_KEY="your_64char_hex_private_key"
+python3 petguard_final_v4_9.py
+```
 
-### Why now?
-In light of recent lawsuits (Dec 2026) regarding "Public Nuisance" and "Deceptive Safety," DTAC provides the evidence needed to prove compliance in any jurisdiction.
+## Regulatory Context (Dec 2026)
+In light of recent US State AG lawsuits regarding "Deceptive AI Safety," this framework provides the **Forensic Evidence Trail** required to prove deterministic compliance in physical and digital asset distribution.
+
+## License
+Apache License 2.0 (Contains explicit patent grant).
