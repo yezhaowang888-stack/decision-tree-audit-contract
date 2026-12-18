@@ -1,5 +1,13 @@
 # Decision Tree Audit Contract (DTAC) - Reference Implementation
 
+## 🎁 Special End-of-Year Offer (Dec 2026)
+Discover the fictional origin and philosophical foundation of the DTAC framework in the techno-thriller **"Countless Coincidences"**.
+
+As part of the **Smashwords 2026 End of Year Sale**, the full ebook is now available at **50% OFF**.
+- **Promo Price**: Available globally via Books2Read.
+- **Direct Link**: [Get 50% OFF here](https://books2read.com/u/Or1p5o)
+- **Campaign**: #EOYSale26 (Ends Dec 31, 2026)
+
 ## Overview
 This repository contains the official reference implementation of the **Decision Tree Audit Contract (DTAC)**, specifically the **PetGuard v4.9 Industrial Edition**.
 
